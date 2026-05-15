@@ -1,0 +1,11 @@
+Routing Notes
+
+Server:
+DM1
+
+Purpose:
+DM1 was configured as the router between the project networks.
+
+Networks:
+- 192.168.100.0/24
+- 192.168.200.0/24

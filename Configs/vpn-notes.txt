@@ -1,0 +1,9 @@
+VPN Notes
+
+Server:
+DC1
+
+Configured:
+- Remote Access Service
+- VPN access for client machines
+- VPN test user account

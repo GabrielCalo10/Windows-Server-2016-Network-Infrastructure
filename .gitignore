@@ -1,0 +1,33 @@
+# VMware virtual machine files
+*.vmdk
+*.vmx
+*.vmxf
+*.vmsd
+*.vmsn
+*.nvram
+*.lck
+*.vmem
+*.vmss
+*.log
+
+# ISO and installer files
+*.iso
+*.exe
+*.msi
+
+# Credentials and secrets
+*.key
+*.pem
+*.pfx
+*.cer
+*.crt
+.env
+secrets/
+credentials/
+passwords.txt
+passwords.csv
+admin-passwords.txt
+
+# Windows system files
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,9 @@
+DNS Notes
+
+Server:
+DC1
+
+Configured:
+- Forward lookup zone for gcalo.local
+- Reverse lookup zone
+- Client DNS settings tested using ipconfig /all and nslookup

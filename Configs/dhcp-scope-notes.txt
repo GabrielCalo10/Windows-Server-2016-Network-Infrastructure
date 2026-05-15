@@ -1,0 +1,15 @@
+DHCP Scope Notes
+
+Server:
+DC1
+
+Scope:
+192.168.100.0/24
+
+Configured options:
+- Default gateway
+- DNS server
+- WINS server
+
+Reservation:
+CL2 was configured with a DHCP reservation.
